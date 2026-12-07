@@ -2,7 +2,7 @@
 [tools]
 node = "26.14.0"
 "npm:oxfmt" = "0.80.0"
-prek = "0.6.0"
+prek = "0.6.1"
 committed = "1.1.12"
 shellcheck = "0.11.0"
 actionlint = "1.7.12"
