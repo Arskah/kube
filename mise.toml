@@ -1,6 +1,6 @@
 # The tools of the Git hooks and of CI. `mise install` also installs the Git hooks.
 [tools]
-node = "26.14.0"
+node = "26.15.0"
 "npm:oxfmt" = "0.80.0"
 prek = "0.6.0"
 committed = "1.1.12"
