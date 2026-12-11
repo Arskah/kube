@@ -83,7 +83,7 @@ spec:
         # /proc and /sys masked, which stops it from mounting them for the job containers), and user
         # namespaces enabled on the nodes (talos/patches/all.yaml).
         - name: dind
-          image: docker:29.10.1-dind-rootless@sha256:5e9c9ba41ba85de700f2b27e8fca05e85c05c68a5412ac7fd790b07fe039262f
+          image: docker:29.10.2-dind-rootless@sha256:050be9f76fef6484506bdafa3ff56fe4632d37dbc0c6ae961cf85be06a89da1a
           restartPolicy: Always
           securityContext:
             privileged: true
